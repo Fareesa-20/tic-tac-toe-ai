@@ -61,9 +61,3 @@ python -m pip install -r requirements.txt
 ```
 python -m streamlit run app.py
 ```
-
-## Deploy on Streamlit Community Cloud
-
-1. Push `app.py`, `requirements.txt`, and `README.md` to a GitHub repository.
-2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with your GitHub account.
-3. Click **Create app**, choose your repository and branch, set **Main file path** to `app.py`, and click **Deploy**.
